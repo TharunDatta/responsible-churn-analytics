@@ -1,0 +1,8 @@
+risk,severity,likelihood,mitigation,owner,trigger,fallback
+Unknown provenance or permission,high,high,Verify consent and source before use,data steward,Unknown or withdrawn consent,Do not process
+Post-outcome leakage,high,medium,Timestamp feature and label windows,ML engineer,Post-outcome record identified,Remove feature and retrain
+Tiny unrepresentative sample,high,high,Collect prospective representative data,product owner,Unstable evaluation,Reviewed non-ML baseline
+Unfair proxy effects,high,medium,Audit plan and spend slices,review lead,Error disparity above threshold,Pause subgroup scoring and review
+Unwanted contact,medium,medium,Opt-in and human review,retention specialist,Complaint or opt-out,Suppress outreach
+Data or performance drift,high,medium,Weekly missingness and error monitoring,ML engineer,Missingness rises >10 percentage points,Rollback to rule
+Overconfidence,high,medium,Abstain for uncertain or invalid inputs,review lead,Confidence between 0.35 and 0.65,Human review

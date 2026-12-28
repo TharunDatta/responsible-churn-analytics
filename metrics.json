@@ -1,0 +1,71 @@
+{
+  "n": 12,
+  "labels": {
+    "0": 7,
+    "1": 5
+  },
+  "missing": {
+    "customer_id": 0,
+    "tenure_months": 0,
+    "support_tickets": 0,
+    "monthly_spend_inr": 0,
+    "last_login_days": 0,
+    "plan_type": 0,
+    "churned": 0
+  },
+  "majority": {
+    "accuracy": 0.5833333333333334,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "confusion_matrix": [
+      [
+        7,
+        0
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "hypothetical_cost_inr": 2500
+  },
+  "rule": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        7,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "hypothetical_cost_inr": 0
+  },
+  "logistic": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        7,
+        0
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "hypothetical_cost_inr": 0,
+    "roc_auc": 1.0,
+    "average_precision": 1.0
+  },
+  "uncertain_review_count": 1,
+  "warning": "Illustrative leave-one-out scores on 12 rows only; not production validation."
+}
