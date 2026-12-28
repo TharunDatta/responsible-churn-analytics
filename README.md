@@ -7,10 +7,10 @@ python -m pip install -r requirements.txt
 python baseline.py
 jupyter notebook baseline.ipynb
 ```
-Read [problem framing](problem_framing_memo.md), [data card](responsible_data_card.md) and [risk register](risk_register.csv). The official starter sample has only 12 observations, so this is a pedagogical baseline, not evidence of production readiness. No personal identifiers are used as model features.
+Read [problem framing](problem_framing_memo.md), [data card](responsible_data_card.md) and [risk register](risk_register.csv). The independently generated synthetic sample has only 12 fictional observations, so this is a pedagogical baseline, not evidence of production readiness. No personal identifiers are used as model features.
 
 
-The starter CSV is included at the repository root. The baseline script writes refreshed metrics to the results directory.
+The synthetic CSV is included at the repository root and can be reproduced with `python generate_data.py`. No original customer records are used. The baseline script writes refreshed metrics to the results directory.
 
 
 ## Repository files

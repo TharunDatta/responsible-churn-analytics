@@ -31,41 +31,41 @@
     "hypothetical_cost_inr": 2500
   },
   "rule": {
-    "accuracy": 1.0,
-    "precision": 1.0,
-    "recall": 1.0,
-    "f1": 1.0,
+    "accuracy": 0.75,
+    "precision": 0.6666666666666666,
+    "recall": 0.8,
+    "f1": 0.7272727272727273,
     "confusion_matrix": [
       [
-        7,
-        0
+        5,
+        2
       ],
       [
-        0,
-        5
+        1,
+        4
       ]
     ],
-    "hypothetical_cost_inr": 0
+    "hypothetical_cost_inr": 700
   },
   "logistic": {
-    "accuracy": 1.0,
-    "precision": 1.0,
+    "accuracy": 0.9166666666666666,
+    "precision": 0.8333333333333334,
     "recall": 1.0,
-    "f1": 1.0,
+    "f1": 0.9090909090909091,
     "confusion_matrix": [
       [
-        7,
-        0
+        6,
+        1
       ],
       [
         0,
         5
       ]
     ],
-    "hypothetical_cost_inr": 0,
-    "roc_auc": 1.0,
-    "average_precision": 1.0
+    "hypothetical_cost_inr": 100,
+    "roc_auc": 0.942857142857143,
+    "average_precision": 0.9266666666666665
   },
-  "uncertain_review_count": 1,
+  "uncertain_review_count": 3,
   "warning": "Illustrative leave-one-out scores on 12 rows only; not production validation."
 }

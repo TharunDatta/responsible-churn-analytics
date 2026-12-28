@@ -1,7 +1,7 @@
 # Problem framing memo
 **Decision:** Should a retention specialist review a subscriber for optional support outreach? The action is a reversible invitation to help, never cancellation, pricing changes, or service denial.
 
-**Prediction target:** Whether an active subscription churns within the following 30 days. The supplied CSV does not document the precise label window; this is the proposed business definition, not an assertion about its source. Unit: one active customer at a fixed prediction date; one row per customer. Decision made weekly, use only data known at scoring time, contact within 7 days when permitted. A no-outreach comparison group must be retained to measure incremental impact.
+**Prediction target:** Whether an active subscription churns within the following 30 days. The synthetic labels are assigned by a deterministic illustrative score; the 30-day outcome is a proposed business definition, not observed behavior. Unit: one active customer at a fixed prediction date; one row per customer. Decision made weekly, use only data known at scoring time, contact within 7 days when permitted. A no-outreach comparison group must be retained to measure incremental impact.
 
 **Non-ML baseline:** Review customers with at least 3 support tickets and 10 days since last login. Compare a constant majority classifier and the explicit rule against a small regularized logistic regression. No automated outreach from the notebook. Given 12 rows, a large model is not justified; gather a consented, timestamped prospective sample and validate on later time periods before deployment.
 
